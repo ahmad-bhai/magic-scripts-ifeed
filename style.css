@@ -34,8 +34,8 @@ img {
     top: 20.2px;
     left: 305.8px;
 
-    width:23.6px;
-    height:13.2px;
+    width: 23.6px;
+    height: 13.2px;
 
     background: #a8a8a8;
     border-radius: 3px;
@@ -95,6 +95,7 @@ img {
     color: crimson;
     display: none;
 }
+
 
 .chat_time {
     position: absolute;
