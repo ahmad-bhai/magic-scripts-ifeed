@@ -101,7 +101,7 @@
         hide3El.style.background = "#000000";
       }
       document.querySelectorAll(".hide1, .hide2").forEach(el => {
-        el.style.background = "#0D1014";
+        el.style.background = "#0E1115";
       });
     } else {
       if (bgImgEl) bgImgEl.setAttribute("src", "https://ms-ifeeds.vercel.app/w.jpeg");
