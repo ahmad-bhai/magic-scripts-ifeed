@@ -31,26 +31,27 @@ img {
 
 .battery {
     position: absolute;
-    top: 20.2px;
-    left: 305.8px;
-
-    width:23.6px;
-    height:13.2px;
-
-    background: #a8a8a8;
-    border-radius: 3px;
-    overflow: hidden;
+    top: 20.6px;
+    left: 305px;
+    font-weight: 800;
+    font-size: 18px;
+    width:25px;
+    height:12.3px;
+    background: #a8a9ab;
+    border-radius: 4px;
 }
 
 .level {
     position: absolute;
-    left: 0;
-    top: 0;
-    height: 100%;
-    width: 0%;
+    top: 20.6px;
+    left: 305px;
+    font-weight: 800;
+    font-size: 18px;
+    width:25px;
+    height:12.3px;
     background: #000;
-    border-radius: 3px;
-    transition: .25s;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
 }
 
 .percent {
@@ -80,20 +81,17 @@ img {
 .bat_inp {
     position: absolute;
     top: 40px;
-    left: 245px;
+    left: 300px;
     width: 50px;
     outline: none;
-    display: none;
 }
 
 .bat_label {
     position: absolute;
     top: 40px;
-    left: 120px;
+    left: 220px;
     font-size: 14px;
     font-weight: bold;
-    color: crimson;
-    display: none;
 }
 
 .chat_time {
