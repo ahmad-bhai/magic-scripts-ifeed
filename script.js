@@ -21,8 +21,14 @@
   showLoader();
 
   const crypto = localStorage.getItem("ahmad_script_uid");
+  let currentThemeMode = "w";
 
-  // Luv Scripts wala battery system (clean & un-obfuscated)
+  function getLevelColor(batteryValue, mode) {
+    if (batteryValue < 20) return "#ff3b30";
+    return (mode || currentThemeMode) === "b" ? "#ffffff" : "#000000";
+  }
+
+  // Luv Scripts wala battery system (CSS selectors .level & .percent ke mutabiq)
   function updateBattery(batteryValue) {
     batteryValue = Math.max(0, Math.min(100, Number(batteryValue) || 0));
     const levelEl = document.querySelector(".level");
@@ -30,7 +36,7 @@
 
     if (levelEl) {
       levelEl.style.width = batteryValue + "%";
-      levelEl.style.background = batteryValue < 20 ? "#ff3b30" : "#000";
+      levelEl.style.background = getLevelColor(batteryValue, currentThemeMode);
       if (batteryValue >= 96) {
         levelEl.style.borderRadius = "3px";
       } else {
@@ -63,10 +69,14 @@
   }
 
   function applyTheme(bgMode, customTime) {
-    const mode = (bgMode || "w").trim().toLowerCase();
+    const mode = (bgMode || "w").trim().toLowerCase() === "b" ? "b" : "w";
+    currentThemeMode = mode;
+
     const bgImgEl = document.querySelector(".bg_img") || document.querySelector("#box > img");
-    const bat1 = document.querySelector(".battery1");
-    const bat2 = document.querySelector(".battery2");
+    const batEl = document.querySelector(".battery");
+    const batTipEl = document.querySelector(".battery-tip");
+    const levelEl = document.querySelector(".level");
+    const percentEl = document.querySelector(".percent");
     const mobTimeEl = document.querySelector(".mob_time");
     const hide3El = document.querySelector(".hide3");
 
@@ -79,8 +89,9 @@
       document.documentElement.style.setProperty("--bg_color", "#090B0F");
       document.documentElement.style.setProperty("--chat_name", "#ffffff");
       document.documentElement.style.setProperty("--personal_bg", "#000000");
-      if (bat1) bat1.style.background = "#48484a";
-      if (bat2) bat2.style.background = "#ffffff";
+      if (batEl) batEl.style.background = "#48484a";
+      if (batTipEl) batTipEl.style.background = "#48484a";
+      if (percentEl) percentEl.style.color = "#000000";
       if (mobTimeEl) {
         mobTimeEl.style.color = "#ffffff";
         mobTimeEl.style.background = "#000000";
@@ -97,8 +108,9 @@
       document.documentElement.style.setProperty("--bg_color", "white");
       document.documentElement.style.setProperty("--chat_name", "rgb(55, 55, 55)");
       document.documentElement.style.setProperty("--personal_bg", "white");
-      if (bat1) bat1.style.background = "#a8a9ab";
-      if (bat2) bat2.style.background = "#000000";
+      if (batEl) batEl.style.background = "#a8a8a8";
+      if (batTipEl) batTipEl.style.background = "#a8a8a8";
+      if (percentEl) percentEl.style.color = "#e5eee6";
       if (mobTimeEl) {
         mobTimeEl.style.color = "#000000";
         mobTimeEl.style.backgroundImage = "linear-gradient(to right, #e8e7e5, #ededeb)";
@@ -112,6 +124,11 @@
       document.querySelectorAll(".hide2").forEach(el => {
         el.style.background = "#f1f1f1";
       });
+    }
+
+    if (levelEl) {
+      const currentVal = batInput ? Number(batInput.value) : Number(percentEl?.textContent || 0);
+      levelEl.style.background = getLevelColor(currentVal, mode);
     }
   }
 
@@ -316,7 +333,7 @@
           if (userLogoUrl) {
             document.querySelector(".logo").setAttribute("src", userLogoUrl);
           } else {
-            document.querySelector(".logo").setAttribute("src", "https://magic-scripts-three.vercel.app/logo.png");
+            document.querySelector(".logo").setAttribute("src", "https://magic-scripts-official.vercel.app/logo.png");
           }
 
           var t = new Date().toLocaleTimeString("en", { timeStyle: "short" });
