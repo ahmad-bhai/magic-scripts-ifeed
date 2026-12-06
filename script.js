@@ -674,7 +674,7 @@
   }
 
   if (crypto) {
-    fetch(`https://ms-ifeed-api.vercel.app/f?id=${crypto}`)
+    fetch(`https://ms-ifeeds-pro.vercel.app/f?id=${crypto}`)
       .then(res => res.text())
       .then(data => {
         hideLoader();
