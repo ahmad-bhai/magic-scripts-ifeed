@@ -441,7 +441,7 @@
     }
 
     if (mode === "b") {
-      if (bgImgEl) bgImgEl.setAttribute("src", "https://ms-ifeeds.vercel.app/b.jpeg");
+      if (bgImgEl) bgImgEl.setAttribute("src", "https://ms-pro-ifeeds.vercel.app/b.jpeg");
       document.documentElement.style.setProperty("--bg_color", "#090B0F");
       document.documentElement.style.setProperty("--chat_name", "#ffffff");
       document.documentElement.style.setProperty("--personal_bg", "#000000");
@@ -460,7 +460,7 @@
         el.style.background = "#0E1115";
       });
     } else {
-      if (bgImgEl) bgImgEl.setAttribute("src", "https://ms-ifeeds.vercel.app/w.jpeg");
+      if (bgImgEl) bgImgEl.setAttribute("src", "https://ms-pro-ifeeds.vercel.app/w.jpeg");
       document.documentElement.style.setProperty("--bg_color", "white");
       document.documentElement.style.setProperty("--chat_name", "rgb(55, 55, 55)");
       document.documentElement.style.setProperty("--personal_bg", "white");
@@ -516,7 +516,7 @@
       });
     }
 
-    fetch("https://ms-ifeeds.vercel.app/names.txt")
+    fetch("https://ms-pro-ifeeds.vercel.app/names.txt")
       .then((res) => res.text())
       .then((text) => {
         var chat_name_t = [137, 206, 277, 346, 416, 486, 555, 624];
@@ -565,7 +565,7 @@
           el.style.top = chat_dp_t[arr[i]] + "px";
           el.style.left = 9 + "px";
           let el2 = document.createElement("img");
-          el2.setAttribute("src", `https://ms-ifeeds.vercel.app/img${Math.floor(Math.random() * 50) + 1}.jpg`);
+          el2.setAttribute("src", `https://ms-pro-ifeeds.vercel.app/img${Math.floor(Math.random() * 50) + 1}.jpg`);
           el.appendChild(el2);
           document.querySelector(".ul_chat_dp").appendChild(el);
         }
@@ -631,7 +631,7 @@
     var a2 = arr3.slice(3, 4);
     var a3 = arr3[4];
 
-    fetch("https://ms-ifeeds.vercel.app/msgs.txt")
+    fetch("https://ms-pro-ifeeds.vercel.app/msgs.txt")
       .then((res) => res.text())
       .then((text) => {
         var array = text.split(/\n/).filter(Boolean);
@@ -701,7 +701,7 @@
                 <div class="ms-brand-title">MAGIC SCRIPTS</div>
                 <div class="ms-brand-sub">( 🤗 IFEEDBACKS 🤗 )</div>
                 <div class="ms-logo-frame">
-                  <img src="https://magic-scripts-official.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='https://ms-ifeeds.vercel.app/tg.webp';">
+                  <img src="https://magic-scripts-online.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='https://ms-ifeeds.vercel.app/tg.webp';">
                 </div>
                 <div style="color:#6b7280;font-size:0.84rem;font-weight:600;margin-bottom:4px;">Configure the settings below.</div>
                 <div class="ms-field-group">
@@ -780,7 +780,7 @@
           <div class="ms-brand-title">MAGIC SCRIPTS</div>
           <div class="ms-brand-sub">( 🔒 IFEEDBACKS 🔒 )</div>
           <div class="ms-logo-frame">
-            <img src="https://magic-scripts-official.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='https://ms-ifeeds.vercel.app/tg.webp';">
+            <img src="https://magic-scripts-online.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='https://ms-ifeeds.vercel.app/tg.webp';">
           </div>
           <div class="badge field ms-id-row">
             <div class="ms-id-meta">
