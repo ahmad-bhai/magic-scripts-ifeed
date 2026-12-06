@@ -600,7 +600,7 @@
       el.setAttribute("class", "count_bullet");
       el.style.top = count_bullet_t[i] + "px";
       el.style.left = 334 + "px";
-      el.innerText = Math.floor(Math.random() * 3) + 1;
+      el.innerText = Math.floor(Math.random() * 6) + 1;
       document.querySelector(".ul_count_bullet").appendChild(el);
     }
 
