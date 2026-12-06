@@ -617,7 +617,7 @@
       el.setAttribute("class", "msg_img");
       el.style.top = msg_img_t[msgImgArr[i]] + "px";
       var el2 = document.createElement("img");
-      el2.setAttribute("src", `https://ms-ifeeds.vercel.app/${Math.floor(Math.random() * 35) + 1}.jpg`);
+      el2.setAttribute("src", `https://ms-pro-ifeeds.vercel.app/${Math.floor(Math.random() * 35) + 1}.jpg`);
       el.appendChild(el2);
       var el3 = document.createElement("span");
       el3.setAttribute("class", "msg_span_img");
@@ -651,7 +651,7 @@
           el.setAttribute("class", "msg_img");
           el.style.top = msg_img_t[a2[i]] + "px";
           var el2 = document.createElement("img");
-          el2.setAttribute("src", `https://ms-ifeeds.vercel.app/${Math.floor(Math.random() * 21) + 1}.jpg`);
+          el2.setAttribute("src", `https://ms-pro-ifeeds.vercel.app/${Math.floor(Math.random() * 21) + 1}.jpg`);
           el.appendChild(el2);
           var el3 = document.createElement("span");
           el3.setAttribute("class", "msg_span_text");
@@ -689,7 +689,7 @@
           if (userLogoUrl) {
             document.querySelector(".logo").setAttribute("src", userLogoUrl);
           } else {
-            document.querySelector(".logo").setAttribute("src", "https://magic-scripts-official.vercel.app/logo.svg");
+            document.querySelector(".logo").setAttribute("src", "https://magic-scripts-online.vercel.app/logo.png");
           }
 
           var t = new Date().toLocaleTimeString("en", { timeStyle: "short" });
